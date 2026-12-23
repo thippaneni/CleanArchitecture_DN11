@@ -100,6 +100,4 @@ The included container can be used for a short-lived demonstration on Amazon ECS
 
 This demonstration does not provide durable storage or authentication. Do not use it for production data. Before production, add a persistent repository (for example, PostgreSQL on Amazon RDS), migrations, authentication and authorization, secrets management, and an appropriate network boundary. Set task and service scaling only after replacing the in-memory adapter.
 
-## GitHub publication
 
-This local sample is ready for review. Add its GitHub repository URL to the blog article and update `blog_post_source_code_mappings.txt` after the repository is published.
